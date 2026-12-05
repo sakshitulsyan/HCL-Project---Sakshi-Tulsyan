@@ -1,0 +1,66 @@
+-- ============================================================================
+-- Power BI DAX Measures for Student Performance & Attendance Dashboard
+-- Model Table: FACT_STUDENT_PERFORMANCE
+-- ============================================================================
+
+Total Students = COUNTROWS(FACT_STUDENT_PERFORMANCE)
+
+Attendance Threshold % = SELECTEDVALUE('Attendance Threshold'[Threshold], 0.75)
+
+Low Attendance Students =
+CALCULATE(
+    COUNTROWS(FACT_STUDENT_PERFORMANCE),
+    FILTER(
+        FACT_STUDENT_PERFORMANCE,
+        (FACT_STUDENT_PERFORMANCE[Attendance_Pct] / 100) < [Attendance Threshold %]
+    )
+)
+
+Passed Students =
+CALCULATE(
+    COUNTROWS(FACT_STUDENT_PERFORMANCE),
+    FACT_STUDENT_PERFORMANCE[Final_Result] = "Pass"
+)
+
+Overall Pass Rate % =
+DIVIDE([Passed Students], [Total Students], 0)
+
+Average Marks % =
+AVERAGE(FACT_STUDENT_PERFORMANCE[Percentage]) / 100
+
+Average Attendance % =
+AVERAGE(FACT_STUDENT_PERFORMANCE[Attendance_Pct]) / 100
+
+Absent Student Cases =
+CALCULATE(
+    COUNTROWS(FACT_STUDENT_PERFORMANCE),
+    FACT_STUDENT_PERFORMANCE[Absent_Subjects] > 0
+)
+
+Dynamic Standard Rank =
+RANKX(
+    ALLSELECTED(FACT_STUDENT_PERFORMANCE),
+    CALCULATE(SUM(FACT_STUDENT_PERFORMANCE[Total_Marks])),
+    ,
+    DESC,
+    SKIP
+)
+
+Dynamic Dense Rank =
+RANKX(
+    ALLSELECTED(FACT_STUDENT_PERFORMANCE),
+    CALCULATE(SUM(FACT_STUDENT_PERFORMANCE[Total_Marks])),
+    ,
+    DESC,
+    DENSE
+)
+
+Shortfall Classes Needed =
+MAX(
+    0,
+    ROUNDUP(
+        [Attendance Threshold %] * SELECTEDVALUE(FACT_STUDENT_PERFORMANCE[Classes_Conducted])
+        - SELECTEDVALUE(FACT_STUDENT_PERFORMANCE[Classes_Attended]),
+        0
+    )
+)

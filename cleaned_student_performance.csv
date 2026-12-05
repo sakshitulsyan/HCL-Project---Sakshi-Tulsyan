@@ -1,0 +1,121 @@
+Student_ID,Student_Name,Gender,Program,Section,Semester,Math_Marks,Core1_Marks,Core2_Marks,Core3_Marks,Comm_Marks,Absent_Subjects,Min_Subject_Mark,Total_Marks,Percentage,Academic_Grade,Standard_Rank,Dense_Rank,Tie_Flag,Classes_Conducted,Classes_Attended,Attendance_Pct,Attendance_Status,Final_Result
+STU-1001,Advik Verma,Male,B.Tech CSE,A,2025-26 Sem 2,97,96,95,96,94,0,94,478,95.6,A+,1,1,Unique,120,117,97.5,Eligible,Pass
+STU-1002,Tanvi Iyer,Female,B.Tech CSE,A,2025-26 Sem 2,91,92,90,91,92,0,90,456,91.2,A+,12,9,Unique,120,110,91.7,Eligible,Pass
+STU-1003,Reyansh Desai,Male,B.Tech CSE,A,2025-26 Sem 2,58,67,72,57,56,0,56,310,62.0,B,89,66,Unique,120,94,78.3,Eligible,Pass
+STU-1004,Ishita Iyer,Female,B.Tech CSE,A,2025-26 Sem 2,82,78,89,82,78,0,78,409,81.8,A,37,27,Tie (2),120,119,99.2,Eligible,Pass
+STU-1005,Kabir Pandey,Male,B.Tech CSE,A,2025-26 Sem 2,75,71,60,75,76,0,60,357,71.4,B+,58,42,Unique,120,82,68.3,Low Attendance,Detained (Low Att.)
+STU-1006,Myra Pillai,Female,B.Tech CSE,A,2025-26 Sem 2,78,AB,81,75,79,1,0,313,62.6,F (AB),85,64,Unique,120,96,80.0,Eligible,Fail (Absent)
+STU-1007,Nikhil Pillai,Male,B.Tech CSE,A,2025-26 Sem 2,99,99,99,95,74,0,74,466,93.2,A+,4,3,Tie (2),120,119,99.2,Eligible,Pass
+STU-1008,Nandini Gupta,Female,B.Tech CSE,A,2025-26 Sem 2,63,71,63,76,74,0,63,347,69.4,B,65,48,Unique,120,106,88.3,Eligible,Pass
+STU-1009,Advik Kapoor,Male,B.Tech CSE,A,2025-26 Sem 2,88,86,89,87,85,0,85,435,87.0,A,25,19,Unique,120,88,73.3,Low Attendance,Detained (Low Att.)
+STU-1010,Nisha Agarwal,Female,B.Tech CSE,A,2025-26 Sem 2,65,68,59,61,73,0,59,326,65.2,B,76,57,Tie (2),120,98,81.7,Eligible,Pass
+STU-1011,Rohan Pandey,Male,B.Tech CSE,A,2025-26 Sem 2,68,53,67,56,70,0,53,314,62.8,B,84,63,Unique,120,98,81.7,Eligible,Pass
+STU-1012,Pooja Malhotra,Female,B.Tech CSE,A,2025-26 Sem 2,61,62,67,73,61,0,61,324,64.8,B,79,59,Unique,120,91,75.8,Eligible,Pass
+STU-1013,Deepak Chauhan,Male,B.Tech CSE,A,2025-26 Sem 2,99,85,89,95,86,0,85,454,90.8,A+,13,10,Tie (2),120,115,95.8,Eligible,Pass
+STU-1014,Ananya Rao,Female,B.Tech CSE,A,2025-26 Sem 2,66,72,75,63,70,0,63,346,69.2,B,66,49,Unique,120,115,95.8,Eligible,Pass
+STU-1015,Ankit Sharma,Male,B.Tech CSE,A,2025-26 Sem 2,88,92,93,99,85,0,85,457,91.4,A+,11,8,Unique,120,119,99.2,Eligible,Pass
+STU-1016,Vihaan Bansal,Male,B.Tech CSE,B,2025-26 Sem 2,94,95,92,93,94,0,92,468,93.6,A+,2,2,Tie (2),120,114,95.0,Eligible,Pass
+STU-1017,Nandini Khanna,Female,B.Tech CSE,B,2025-26 Sem 2,84,85,83,84,84,0,83,420,84.0,A,27,21,Tie (3),120,102,85.0,Eligible,Pass
+STU-1018,Krishna Bhatt,Male,B.Tech CSE,B,2025-26 Sem 2,71,65,69,71,72,0,65,348,69.6,B,63,47,Tie (2),120,106,88.3,Eligible,Pass
+STU-1019,Nisha Khanna,Female,B.Tech CSE,B,2025-26 Sem 2,79,81,76,80,78,0,76,394,78.8,B+,46,32,Tie (2),120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1020,Ayaan Kulkarni,Male,B.Tech CSE,B,2025-26 Sem 2,62,59,64,53,58,0,53,296,59.2,C,92,69,Unique,120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1021,Swati Saxena,Female,B.Tech CSE,B,2025-26 Sem 2,94,87,92,89,97,0,87,459,91.8,A+,9,6,Unique,120,119,99.2,Eligible,Pass
+STU-1022,Vihaan Choudhary,Male,B.Tech CSE,B,2025-26 Sem 2,86,92,93,97,85,0,85,453,90.6,A+,15,11,Unique,120,119,99.2,Eligible,Pass
+STU-1023,Bhavna Chauhan,Female,B.Tech CSE,B,2025-26 Sem 2,65,68,AB,70,72,1,0,275,55.0,F (AB),107,81,Tie (2),120,92,76.7,Eligible,Fail (Absent)
+STU-1024,Karan Desai,Male,B.Tech CSE,B,2025-26 Sem 2,97,93,97,87,91,0,87,465,93.0,A+,6,4,Tie (2),120,119,99.2,Eligible,Pass
+STU-1025,Meera Iyer,Female,B.Tech CSE,B,2025-26 Sem 2,86,93,94,95,84,0,84,452,90.4,A+,16,12,Tie (2),120,119,99.2,Eligible,Pass
+STU-1026,Deepak Choudhary,Male,B.Tech CSE,B,2025-26 Sem 2,72,34,75,70,74,0,34,325,65.0,F,78,58,Unique,120,100,83.3,Eligible,Fail (Marks)
+STU-1027,Nisha Singh,Female,B.Tech CSE,B,2025-26 Sem 2,99,88,91,99,89,0,88,466,93.2,A+,4,3,Tie (2),120,119,99.2,Eligible,Pass
+STU-1028,Aditya Desai,Male,B.Tech CSE,B,2025-26 Sem 2,92,89,96,85,90,0,85,452,90.4,A+,16,12,Tie (2),120,110,91.7,Eligible,Pass
+STU-1029,Nandini Mishra,Female,B.Tech CSE,B,2025-26 Sem 2,74,88,81,89,81,0,74,413,82.6,A,33,25,Tie (2),120,119,99.2,Eligible,Pass
+STU-1030,Krishna Mishra,Male,B.Tech CSE,B,2025-26 Sem 2,81,79,81,86,90,0,79,417,83.4,A,30,22,Unique,120,113,94.2,Eligible,Pass
+STU-1031,Kabir Verma,Male,B.Tech AI&DS,A,2025-26 Sem 2,92,96,94,94,92,0,92,468,93.6,A+,2,2,Tie (2),120,112,93.3,Eligible,Pass
+STU-1032,Pari Rao,Female,B.Tech AI&DS,A,2025-26 Sem 2,90,91,89,90,90,0,89,450,90.0,A+,18,13,Unique,120,108,90.0,Eligible,Pass
+STU-1033,Deepak Joshi,Male,B.Tech AI&DS,A,2025-26 Sem 2,79,79,74,78,91,0,74,401,80.2,A,42,30,Tie (3),120,113,94.2,Eligible,Pass
+STU-1034,Swati Tiwari,Female,B.Tech AI&DS,A,2025-26 Sem 2,76,71,60,59,71,0,59,337,67.4,B,70,53,Tie (2),120,101,84.2,Eligible,Pass
+STU-1035,Vihaan Gupta,Male,B.Tech AI&DS,A,2025-26 Sem 2,57,57,52,60,62,0,52,288,57.6,C,100,75,Tie (2),120,91,75.8,Eligible,Pass
+STU-1036,Kriti Yadav,Female,B.Tech AI&DS,A,2025-26 Sem 2,74,72,75,71,73,0,71,365,73.0,B+,55,40,Tie (2),120,90,75.0,Eligible,Pass
+STU-1037,Siddharth Joshi,Male,B.Tech AI&DS,A,2025-26 Sem 2,67,76,82,71,69,0,67,365,73.0,B+,55,40,Tie (2),120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1038,Divya Goyal,Female,B.Tech AI&DS,A,2025-26 Sem 2,57,59,61,52,65,0,52,294,58.8,C,94,71,Tie (2),120,76,63.3,Low Attendance,Detained (Low Att.)
+STU-1039,Atharv Rao,Male,B.Tech AI&DS,A,2025-26 Sem 2,77,83,71,85,80,0,71,396,79.2,B+,45,31,Unique,120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1040,Muskan Rao,Female,B.Tech AI&DS,A,2025-26 Sem 2,54,57,54,64,60,0,54,289,57.8,C,98,74,Tie (2),120,101,84.2,Eligible,Pass
+STU-1041,Advik Bhatt,Male,B.Tech AI&DS,A,2025-26 Sem 2,91,81,97,97,88,0,81,454,90.8,A+,13,10,Tie (2),120,103,85.8,Eligible,Pass
+STU-1042,Pooja Rao,Female,B.Tech AI&DS,A,2025-26 Sem 2,54,55,63,50,66,0,50,288,57.6,C,100,75,Tie (2),120,84,70.0,Low Attendance,Detained (Low Att.)
+STU-1043,Reyansh Yadav,Male,B.Tech AI&DS,A,2025-26 Sem 2,66,51,52,56,67,0,51,292,58.4,C,96,72,Unique,120,90,75.0,Eligible,Pass
+STU-1044,Kriti Malhotra,Female,B.Tech AI&DS,A,2025-26 Sem 2,80,66,80,75,67,0,66,368,73.6,B+,54,39,Unique,120,108,90.0,Eligible,Pass
+STU-1045,Varun Agarwal,Male,B.Tech AI&DS,A,2025-26 Sem 2,68,63,69,73,63,0,63,336,67.2,B,72,54,Tie (2),120,106,88.3,Eligible,Pass
+STU-1046,Yash Saxena,Male,B.Tech AI&DS,B,2025-26 Sem 2,89,90,88,89,89,0,88,445,89.0,A,20,15,Tie (2),120,105,87.5,Eligible,Pass
+STU-1047,Kriti Mehta,Female,B.Tech AI&DS,B,2025-26 Sem 2,82,86,84,85,83,0,82,420,84.0,A,27,21,Tie (3),120,98,81.7,Eligible,Pass
+STU-1048,Siddharth Rao,Male,B.Tech AI&DS,B,2025-26 Sem 2,77,82,73,72,80,0,72,384,76.8,B+,52,37,Unique,120,119,99.2,Eligible,Pass
+STU-1049,Simran Pandey,Female,B.Tech AI&DS,B,2025-26 Sem 2,86,86,93,99,94,0,86,458,91.6,A+,10,7,Unique,120,119,99.2,Eligible,Pass
+STU-1050,Ankit Pandey,Male,B.Tech AI&DS,B,2025-26 Sem 2,90,97,86,98,94,0,86,465,93.0,A+,6,4,Tie (2),120,119,99.2,Eligible,Pass
+STU-1051,Pari Mishra,Female,B.Tech AI&DS,B,2025-26 Sem 2,59,69,61,70,60,0,59,319,63.8,B,81,61,Tie (2),120,94,78.3,Eligible,Pass
+STU-1052,Deepak Bansal,Male,B.Tech AI&DS,B,2025-26 Sem 2,84,83,79,80,85,0,79,411,82.2,A,35,26,Tie (2),120,119,99.2,Eligible,Pass
+STU-1053,Neha Verma,Female,B.Tech AI&DS,B,2025-26 Sem 2,AB,55,AB,60,62,2,0,177,35.4,F (AB),119,91,Unique,120,84,70.0,Low Attendance,Fail (Absent)
+STU-1054,Tushar Bhatt,Male,B.Tech AI&DS,B,2025-26 Sem 2,70,67,71,74,62,0,62,344,68.8,B,67,50,Unique,120,108,90.0,Eligible,Pass
+STU-1055,Diya Singh,Female,B.Tech AI&DS,B,2025-26 Sem 2,79,93,87,90,94,0,79,443,88.6,A,22,16,Unique,120,119,99.2,Eligible,Pass
+STU-1056,Kabir Agarwal,Male,B.Tech AI&DS,B,2025-26 Sem 2,76,88,81,80,79,0,76,404,80.8,A,39,28,Tie (2),120,114,95.0,Eligible,Pass
+STU-1057,Ira Desai,Female,B.Tech AI&DS,B,2025-26 Sem 2,68,71,75,65,71,0,65,350,70.0,B+,61,45,Unique,120,77,64.2,Low Attendance,Detained (Low Att.)
+STU-1058,Gaurav Pillai,Male,B.Tech AI&DS,B,2025-26 Sem 2,83,78,82,91,82,0,78,416,83.2,A,31,23,Unique,120,119,99.2,Eligible,Pass
+STU-1059,Pooja Mishra,Female,B.Tech AI&DS,B,2025-26 Sem 2,63,67,63,71,67,0,63,331,66.2,B,75,56,Unique,120,98,81.7,Eligible,Pass
+STU-1060,Pranav Mehta,Male,B.Tech AI&DS,B,2025-26 Sem 2,61,56,64,60,63,0,56,304,60.8,B,91,68,Unique,120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1061,Vivaan Yadav,Male,B.Tech ECE,A,2025-26 Sem 2,91,87,89,88,90,0,87,445,89.0,A,20,15,Tie (2),120,109,90.8,Eligible,Pass
+STU-1062,Riya Reddy,Female,B.Tech ECE,A,2025-26 Sem 2,89,72,73,89,80,0,72,403,80.6,A,41,29,Unique,120,113,94.2,Eligible,Pass
+STU-1063,Sai Menon,Male,B.Tech ECE,A,2025-26 Sem 2,66,67,68,63,72,0,63,336,67.2,B,72,54,Tie (2),120,76,63.3,Low Attendance,Detained (Low Att.)
+STU-1064,Bhavna Verma,Female,B.Tech ECE,A,2025-26 Sem 2,87,91,89,84,96,0,84,447,89.4,A,19,14,Unique,120,119,99.2,Eligible,Pass
+STU-1065,Aarav Gupta,Male,B.Tech ECE,A,2025-26 Sem 2,62,65,60,64,61,0,60,312,62.4,B,86,65,Tie (3),120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1066,Bhavna Patel,Female,B.Tech ECE,A,2025-26 Sem 2,58,49,48,46,56,0,46,257,51.4,C,112,85,Unique,120,80,66.7,Low Attendance,Detained (Low Att.)
+STU-1067,Aarav Kapoor,Male,B.Tech ECE,A,2025-26 Sem 2,72,69,78,73,62,0,62,354,70.8,B+,59,43,Unique,120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1068,Bhavna Choudhary,Female,B.Tech ECE,A,2025-26 Sem 2,70,81,69,79,79,0,69,378,75.6,B+,53,38,Unique,120,109,90.8,Eligible,Pass
+STU-1069,Arjun Nair,Male,B.Tech ECE,A,2025-26 Sem 2,87,83,74,82,85,0,74,411,82.2,A,35,26,Tie (2),120,119,99.2,Eligible,Pass
+STU-1070,Aditi Chauhan,Female,B.Tech ECE,A,2025-26 Sem 2,66,64,60,60,62,0,60,312,62.4,B,86,65,Tie (3),120,96,80.0,Eligible,Pass
+STU-1071,Shaurya Verma,Male,B.Tech ECE,A,2025-26 Sem 2,38,62,60,58,64,0,38,282,56.4,F,104,78,Unique,120,96,80.0,Eligible,Fail (Marks)
+STU-1072,Shruti Mehta,Female,B.Tech ECE,A,2025-26 Sem 2,86,78,90,82,78,0,78,414,82.8,A,32,24,Unique,120,112,93.3,Eligible,Pass
+STU-1073,Varun Reddy,Male,B.Tech ECE,A,2025-26 Sem 2,53,47,50,46,50,0,46,246,49.2,D,117,89,Unique,120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1074,Prisha Desai,Female,B.Tech ECE,A,2025-26 Sem 2,52,50,56,59,63,0,50,280,56.0,C,106,80,Unique,120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1075,Ishaan Choudhary,Male,B.Tech ECE,A,2025-26 Sem 2,68,68,73,80,72,0,68,361,72.2,B+,57,41,Unique,120,114,95.0,Eligible,Pass
+STU-1076,Tushar Khanna,Male,B.Tech ECE,B,2025-26 Sem 2,85,83,84,84,84,0,83,420,84.0,A,27,21,Tie (3),120,101,84.2,Eligible,Pass
+STU-1077,Saanvi Gupta,Female,B.Tech ECE,B,2025-26 Sem 2,83,78,85,85,78,0,78,409,81.8,A,37,27,Tie (2),120,104,86.7,Eligible,Pass
+STU-1078,Reyansh Singh,Male,B.Tech ECE,B,2025-26 Sem 2,95,82,79,95,87,0,79,438,87.6,A,23,17,Unique,120,119,99.2,Eligible,Pass
+STU-1079,Simran Kulkarni,Female,B.Tech ECE,B,2025-26 Sem 2,71,74,73,64,67,0,64,349,69.8,B,62,46,Unique,120,91,75.8,Eligible,Pass
+STU-1080,Manav Pandey,Male,B.Tech ECE,B,2025-26 Sem 2,55,59,49,47,56,0,47,266,53.2,C,109,82,Unique,120,82,68.3,Low Attendance,Detained (Low Att.)
+STU-1081,Shruti Mishra,Female,B.Tech ECE,B,2025-26 Sem 2,79,75,72,80,83,0,72,389,77.8,B+,49,34,Unique,120,106,88.3,Eligible,Pass
+STU-1082,Ritik Bansal,Male,B.Tech ECE,B,2025-26 Sem 2,62,75,73,71,71,0,62,352,70.4,B+,60,44,Unique,120,103,85.8,Eligible,Pass
+STU-1083,Pari Sharma,Female,B.Tech ECE,B,2025-26 Sem 2,49,48,55,47,54,0,47,253,50.6,C,114,87,Tie (2),120,97,80.8,Eligible,Pass
+STU-1084,Ankit Menon,Male,B.Tech ECE,B,2025-26 Sem 2,57,57,61,61,59,0,57,295,59.0,C,93,70,Unique,120,102,85.0,Eligible,Pass
+STU-1085,Garima Mehta,Female,B.Tech ECE,B,2025-26 Sem 2,97,88,98,90,91,0,88,464,92.8,A+,8,5,Unique,120,119,99.2,Eligible,Pass
+STU-1086,Siddharth Malhotra,Male,B.Tech ECE,B,2025-26 Sem 2,74,86,85,74,85,0,74,404,80.8,A,39,28,Tie (2),120,95,79.2,Eligible,Pass
+STU-1087,Tanvi Malhotra,Female,B.Tech ECE,B,2025-26 Sem 2,64,60,62,63,70,0,60,319,63.8,B,81,61,Tie (2),120,102,85.0,Eligible,Pass
+STU-1088,Atharv Patel,Male,B.Tech ECE,B,2025-26 Sem 2,88,79,79,85,82,0,79,413,82.6,A,33,25,Tie (2),120,119,99.2,Eligible,Pass
+STU-1089,Kavya Khanna,Female,B.Tech ECE,B,2025-26 Sem 2,72,74,69,AB,71,1,0,286,57.2,F (AB),102,76,Unique,120,95,79.2,Eligible,Fail (Absent)
+STU-1090,Vihaan Menon,Male,B.Tech ECE,B,2025-26 Sem 2,66,62,72,68,69,0,62,337,67.4,B,70,53,Tie (2),120,104,86.7,Eligible,Pass
+STU-1091,Ishaan Reddy,Male,B.Tech ME,A,2025-26 Sem 2,67,53,61,59,66,0,53,306,61.2,B,90,67,Unique,120,97,80.8,Eligible,Pass
+STU-1092,Ishita Patel,Female,B.Tech ME,A,2025-26 Sem 2,58,64,66,67,68,0,58,323,64.6,B,80,60,Unique,120,84,70.0,Low Attendance,Detained (Low Att.)
+STU-1093,Dev Chauhan,Male,B.Tech ME,A,2025-26 Sem 2,60,73,72,57,64,0,57,326,65.2,B,76,57,Tie (2),120,89,74.2,Low Attendance,Detained (Low Att.)
+STU-1094,Meera Bansal,Female,B.Tech ME,A,2025-26 Sem 2,55,51,46,57,50,0,46,259,51.8,C,111,84,Unique,120,71,59.2,Low Attendance,Detained (Low Att.)
+STU-1095,Deepak Iyer,Male,B.Tech ME,A,2025-26 Sem 2,55,58,44,50,46,0,44,253,50.6,C,114,87,Tie (2),120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1096,Swati Singh,Female,B.Tech ME,A,2025-26 Sem 2,55,58,52,54,56,0,52,275,55.0,C,107,81,Tie (2),120,78,65.0,Low Attendance,Detained (Low Att.)
+STU-1097,Rohan Chauhan,Male,B.Tech ME,A,2025-26 Sem 2,50,48,57,48,51,0,48,254,50.8,C,113,86,Unique,120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1098,Tanvi Agarwal,Female,B.Tech ME,A,2025-26 Sem 2,80,68,66,69,65,0,65,348,69.6,B,63,47,Tie (2),120,116,96.7,Eligible,Pass
+STU-1099,Sai Verma,Male,B.Tech ME,A,2025-26 Sem 2,35,39,42,38,41,0,35,195,39.0,F,118,90,Unique,120,91,75.8,Eligible,Fail (Marks)
+STU-1100,Bhavna Yadav,Female,B.Tech ME,A,2025-26 Sem 2,65,79,66,65,65,0,65,340,68.0,B,69,52,Unique,120,112,93.3,Eligible,Pass
+STU-1101,Harsh Iyer,Male,B.Tech ME,A,2025-26 Sem 2,63,62,60,65,62,0,60,312,62.4,B,86,65,Tie (3),120,110,91.7,Eligible,Pass
+STU-1102,Divya Sharma,Female,B.Tech ME,A,2025-26 Sem 2,84,91,87,88,87,0,84,437,87.4,A,24,18,Unique,120,119,99.2,Eligible,Pass
+STU-1103,Vihaan Saxena,Male,B.Tech ME,A,2025-26 Sem 2,81,83,70,74,83,0,70,391,78.2,B+,48,33,Unique,120,119,99.2,Eligible,Pass
+STU-1104,Shruti Bansal,Female,B.Tech ME,A,2025-26 Sem 2,54,58,50,65,67,0,50,294,58.8,C,94,71,Tie (2),120,78,65.0,Low Attendance,Detained (Low Att.)
+STU-1105,Ankit Joshi,Male,B.Tech ME,A,2025-26 Sem 2,AB,AB,AB,AB,AB,5,0,0,0.0,F (AB),120,92,Unique,120,54,45.0,Low Attendance,Fail (Absent)
+STU-1106,Vihaan Mehta,Male,B.Tech ME,B,2025-26 Sem 2,78,86,78,78,81,0,78,401,80.2,A,42,30,Tie (3),120,119,99.2,Eligible,Pass
+STU-1107,Pari Kapoor,Female,B.Tech ME,B,2025-26 Sem 2,82,85,80,72,82,0,72,401,80.2,A,42,30,Tie (3),120,100,83.3,Eligible,Pass
+STU-1108,Siddharth Pillai,Male,B.Tech ME,B,2025-26 Sem 2,52,66,53,61,52,0,52,284,56.8,C,103,77,Unique,120,104,86.7,Eligible,Pass
+STU-1109,Garima Khanna,Female,B.Tech ME,B,2025-26 Sem 2,74,84,77,80,79,0,74,394,78.8,B+,46,32,Tie (2),120,98,81.7,Eligible,Pass
+STU-1110,Siddharth Menon,Male,B.Tech ME,B,2025-26 Sem 2,58,71,72,64,68,0,58,333,66.6,B,74,55,Unique,120,79,65.8,Low Attendance,Detained (Low Att.)
+STU-1111,Kavya Gupta,Female,B.Tech ME,B,2025-26 Sem 2,83,79,69,81,76,0,69,388,77.6,B+,50,35,Unique,120,98,81.7,Eligible,Pass
+STU-1112,Karan Agarwal,Male,B.Tech ME,B,2025-26 Sem 2,92,79,89,83,87,0,79,430,86.0,A,26,20,Unique,120,119,99.2,Eligible,Pass
+STU-1113,Diya Goyal,Female,B.Tech ME,B,2025-26 Sem 2,49,51,48,50,52,0,48,250,50.0,C,116,88,Unique,120,66,55.0,Low Attendance,Detained (Low Att.)
+STU-1114,Vihaan Agarwal,Male,B.Tech ME,B,2025-26 Sem 2,65,60,60,64,67,0,60,316,63.2,B,83,62,Unique,120,84,70.0,Low Attendance,Detained (Low Att.)
+STU-1115,Pooja Mehta,Female,B.Tech ME,B,2025-26 Sem 2,67,62,68,72,74,0,62,343,68.6,B,68,51,Unique,120,114,95.0,Eligible,Pass
+STU-1116,Atharv Kapoor,Male,B.Tech ME,B,2025-26 Sem 2,51,56,60,48,49,0,48,264,52.8,C,110,83,Unique,120,95,79.2,Eligible,Pass
+STU-1117,Nandini Nair,Female,B.Tech ME,B,2025-26 Sem 2,85,71,82,70,78,0,70,386,77.2,B+,51,36,Unique,120,96,80.0,Eligible,Pass
+STU-1118,Dev Reddy,Male,B.Tech ME,B,2025-26 Sem 2,50,60,62,60,49,0,49,281,56.2,C,105,79,Unique,120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1119,Riya Menon,Female,B.Tech ME,B,2025-26 Sem 2,56,66,52,56,61,0,52,291,58.2,C,97,73,Unique,120,70,58.3,Low Attendance,Detained (Low Att.)
+STU-1120,Ritik Kumar,Male,B.Tech ME,B,2025-26 Sem 2,62,52,58,56,61,0,52,289,57.8,C,98,74,Tie (2),120,97,80.8,Eligible,Pass

@@ -1,0 +1,14 @@
+{
+  "name": "student-performance-attendance-dashboard",
+  "version": "1.0.0",
+  "description": "Project 12: Student Performance and Attendance Dashboard (SQLite + Local Interactive Dashboard + Excel + Oracle SQL + Python)",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/generate_datasets.js && node scripts/run_sql_pipeline.js && node scripts/build_excel_dashboard.js",
+    "verify": "node scripts/verify_project.js",
+    "start": "node server.js"
+  },
+  "keywords": ["education", "dashboard", "excel", "sql", "analytics"],
+  "license": "ISC",
+  "type": "commonjs"
+}
